@@ -1,0 +1,42 @@
+use push() for new data
+use child(id).set() for custom id
+use update() for updating
+use once() for getting data??
+
+to add to running average: ((A*n)+k)/(n+1)
+to edit running average: ((A*n)-k+k')/n
+
+Usuarios
+    -IdUsuario
+    -Usuario
+    -Correo
+    -Contraseña
+    -Imagen
+
+Talleres
+    -IdTaller
+    -Nombre
+    -Contraseña
+    -Descripción
+    -Ubicación
+    -Puntuación
+    -Aseguradoras
+        -IdAseguradora
+    
+Servicios
+    -IdTaller
+    -Cat1
+        -Servicios
+    -Cat2
+    ...
+    -CatN
+
+Reseñas
+    -IdTaller
+    -IdUsuario
+    -Reseña
+    -Puntuación
+
+Aseguradoras
+    -IdAseguradora
+    -Nombre
